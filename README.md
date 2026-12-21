@@ -21,7 +21,7 @@ All time decisions use PostgreSQL's `now()`, never the worker's own clock.
 
 ## How to run
 
-You only need **Docker** (Docker Desktop on Windows/macOS). Go is not required on your machine.
+You only need **Docker** (Docker Desktop on Windows/macOS). Go is not required on your machine. Make sure Docker Desktop is running before you start (otherwise you get "failed to connect to the docker API").
 
 ```powershell
 git clone https://github.com/ozcnelanur-collab/postgres-job-queue.git
